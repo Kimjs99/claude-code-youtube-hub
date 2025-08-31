@@ -1,0 +1,10 @@
+{
+  "/api/collect/route": "app/api/collect/route.js",
+  "/api/dashboard/route": "app/api/dashboard/route.js",
+  "/api/scheduler/route": "app/api/scheduler/route.js",
+  "/api/test-collection/route": "app/api/test-collection/route.js",
+  "/api/videos/route": "app/api/videos/route.js",
+  "/dashboard/page": "app/dashboard/page.js",
+  "/favicon.ico/route": "app/favicon.ico/route.js",
+  "/page": "app/page.js"
+}

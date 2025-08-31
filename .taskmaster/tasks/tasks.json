@@ -1,0 +1,104 @@
+{
+  "master": {
+    "tasks": [
+      {
+        "id": 1,
+        "title": "Implement Automated Video Collection Scheduling",
+        "description": "Create an automated system to collect Claude Code videos daily at 9 AM using cron jobs",
+        "status": "done",
+        "priority": "high",
+        "details": "Set up node-cron scheduling system with:\n- Daily collection at 9 AM\n- Error handling and retry logic\n- Collection status logging\n- API rate limiting protection\n- Email notifications for failures\n- Integration with existing collection service",
+        "testStrategy": "Test cron job execution, verify error handling, validate collection logs",
+        "dependencies": [],
+        "subtasks": []
+      },
+      {
+        "id": 2,
+        "title": "Create Embedded Video Player Component",
+        "description": "Build a React component for embedded YouTube video playback",
+        "status": "in-progress",
+        "priority": "medium",
+        "details": "Develop video player component with:\n- YouTube embed integration\n- Responsive design\n- Play/pause controls\n- Fullscreen support\n- Loading states\n- Error handling for unavailable videos",
+        "testStrategy": "Test video loading, controls functionality, responsive behavior",
+        "dependencies": [],
+        "subtasks": []
+      },
+      {
+        "id": 3,
+        "title": "Implement User Authentication System",
+        "description": "Add user authentication using NextAuth.js for personalized features",
+        "status": "pending",
+        "priority": "medium",
+        "details": "Set up authentication system with:\n- NextAuth.js configuration\n- Google OAuth integration\n- User session management\n- Protected routes\n- User profile pages\n- Database user model",
+        "testStrategy": "Test login/logout flow, session persistence, route protection",
+        "dependencies": [],
+        "subtasks": []
+      },
+      {
+        "id": 4,
+        "title": "Add Video Favorites and Bookmarking",
+        "description": "Allow users to save and organize their favorite videos",
+        "status": "pending",
+        "priority": "medium",
+        "details": "Implement favorites system with:\n- Add/remove favorite functionality\n- Favorites page for users\n- Personal collections/playlists\n- Database favorites model\n- API endpoints for favorites\n- UI for managing favorites",
+        "testStrategy": "Test favorite actions, favorites page, data persistence",
+        "dependencies": [
+          "3"
+        ],
+        "subtasks": []
+      },
+      {
+        "id": 5,
+        "title": "Production Deployment Setup",
+        "description": "Configure and deploy the application to production on Vercel",
+        "status": "pending",
+        "priority": "high",
+        "details": "Set up production deployment with:\n- Vercel project configuration\n- Environment variables setup\n- PostgreSQL database migration\n- Domain configuration and SSL\n- Performance optimization\n- Error monitoring setup",
+        "testStrategy": "Test production build, verify all features work in production",
+        "dependencies": [],
+        "subtasks": []
+      },
+      {
+        "id": 6,
+        "title": "Enhanced Search and Filtering UI",
+        "description": "Improve the video browsing experience with advanced search and filters",
+        "status": "pending",
+        "priority": "medium",
+        "details": "Build enhanced UI with:\n- Advanced search bar with autocomplete\n- Filter by channel, date, duration\n- Sort options (relevance, date, views)\n- Pagination improvements\n- Search result highlighting\n- Filter state persistence",
+        "testStrategy": "Test search functionality, filter combinations, UI responsiveness",
+        "dependencies": [],
+        "subtasks": []
+      },
+      {
+        "id": 7,
+        "title": "Analytics and Monitoring Integration",
+        "description": "Add comprehensive analytics and system monitoring",
+        "status": "pending",
+        "priority": "low",
+        "details": "Implement monitoring with:\n- Google Analytics setup\n- Video engagement tracking\n- Collection performance metrics\n- Error logging and alerting\n- User behavior analytics\n- System health dashboard",
+        "testStrategy": "Verify analytics data collection, test alert systems",
+        "dependencies": [],
+        "subtasks": []
+      },
+      {
+        "id": 8,
+        "title": "Database Migration to PostgreSQL",
+        "description": "Migrate from file-based storage to PostgreSQL database",
+        "status": "pending",
+        "priority": "medium",
+        "details": "Complete database migration with:\n- PostgreSQL database setup\n- Prisma client integration\n- Data migration scripts\n- Update all API endpoints\n- Performance optimization\n- Backup and recovery procedures",
+        "testStrategy": "Test data migration, verify all operations work with PostgreSQL",
+        "dependencies": [],
+        "subtasks": []
+      }
+    ],
+    "metadata": {
+      "created": "2025-08-24T10:47:00.000Z",
+      "lastUpdated": "2025-08-24T10:47:00.000Z",
+      "totalTasks": 8,
+      "completedTasks": 0,
+      "description": "Tasks for master context",
+      "updated": "2025-08-24T10:59:47.297Z"
+    }
+  }
+}
